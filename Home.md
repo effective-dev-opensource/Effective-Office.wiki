@@ -5,16 +5,16 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 ## Quick Navigation
 
 ### System Overview
-- [Overview](Overview.md) - High-level introduction to the system architecture, core components, and fundamental concepts
-- [System Architecture](System%20Architecture.md) - Comprehensive overview of the system architecture, design patterns, and component interactions
+- [Overview](Overview) - High-level introduction to the system architecture, core components, and fundamental concepts
+- [System Architecture](System Architecture) - Comprehensive overview of the system architecture, design patterns, and component interactions
 
 ### Components
-- [Backend System](Backend%20System.md) - Details about the Spring Boot backend application, REST APIs, and core business logic
-- [Tablet Client Application](Tablet%20Client%20Application.md) - Information about the Compose Multiplatform tablet client application
+- [Backend System](Backend System) - Details about the Spring Boot backend application, REST APIs, and core business logic
+- [Tablet Client Application](Tablet Client Application) - Information about the Compose Multiplatform tablet client application
 
 ### Features and Implementation
-- [Core Features](Core%20Features.md) - Overview of the main features including room booking, real-time status display, and fast booking
-- [Data & Domain Architecture](Data%20%26%20Domain%20Architecture.md) - Details about the domain layer architecture, use case patterns, and data flow
+- [Core Features](Core Features) - Overview of the main features including room booking, real-time status display, and fast booking
+- [Data & Domain Architecture](Data and Domain Architecture) - Details about the domain layer architecture, use case patterns, and data flow
 
 ## Documentation Structure
 
