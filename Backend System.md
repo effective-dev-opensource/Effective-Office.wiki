@@ -7,8 +7,8 @@ through Google Calendar integration. This document covers the backend architectu
 and deployment configuration.
 
 For information about specific features like booking workflows,
-see [Booking Management](/effective-dev-opensource/Effective-Office/3.1-booking-management). For deployment strategies
-and operations, see [Deployment & Operations](/effective-dev-opensource/Effective-Office/7-deployment-and-operations).
+see [Booking Management](Backend System/Booking Management). For deployment strategies
+and operations, see [Deployment and Operations](Deployment and Operations).
 
 Architecture Overview
 ---------------------
