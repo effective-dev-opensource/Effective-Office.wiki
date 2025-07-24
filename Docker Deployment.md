@@ -3,7 +3,7 @@ Docker Deployment
 
 This document covers the containerized deployment architecture of the Effective Office system using Docker and Docker Compose. It explains the multi-environment setup, container orchestration, and deployment automation processes.
 
-For information about application configuration and environment variables, see [Configuration Management](/effective-dev-opensource/Effective-Office/7.2-configuration-management). For overall system architecture context, see [System Architecture](/effective-dev-opensource/Effective-Office/2-system-architecture).
+For information about application configuration and environment variables, see [Configuration Management](Configuration Management). For overall system architecture context, see [System Architecture](System Architecture).
 
 Deployment Architecture Overview
 --------------------------------
