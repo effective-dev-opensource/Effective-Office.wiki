@@ -58,7 +58,7 @@ The tablet client maintains a persistent subscription to real-time updates throu
 
 ### Update Subscription Architecture
 
-![update-subscription-architecture.svg](../media/core-features/real-time-availability-workflow/update-subscription-architecture.svg)
+![update-subscription-architecture.svg](media/core-features/real-time-availability-workflow/update-subscription-architecture.svg)
 
 The update subscription implements the following pattern:
 

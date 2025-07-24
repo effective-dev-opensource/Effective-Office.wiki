@@ -56,7 +56,7 @@ The room selection logic is handled by `SelectRoomUseCase` which implements inte
 
 The booking creation process involves:
 
-![event-creation.svg](../media/core-features/fast-booking-feature/event-creation.svg)
+![event-creation.svg](media/core-features/fast-booking-feature/event-creation.svg)
 
 The system creates an `EventInfo` object with the current time as start time and adds the minimum duration:
 

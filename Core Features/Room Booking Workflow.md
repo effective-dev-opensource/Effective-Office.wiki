@@ -37,7 +37,7 @@ The `BookingEditorComponent` manages complex state transitions during the bookin
 Validation and Conflict Detection
 ---------------------------------
 
-![validation-and-conflict-detection.svg](../media/core-features/room-booking-workflow/validation-and-conflict-detection.svg)
+![validation-and-conflict-detection.svg](media/core-features/room-booking-workflow/validation-and-conflict-detection.svg)
 
 The conflict detection algorithm checks for time overlap using:
 
