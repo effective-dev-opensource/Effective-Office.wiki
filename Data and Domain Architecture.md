@@ -3,7 +3,7 @@ Data & Domain Architecture
 
 This document covers the domain layer architecture and data flow patterns in the Effective Office system. It focuses on the business logic implementation, use case patterns, domain models, and how data flows through the application layers.
 
-For detailed information about specific use case implementations, see [Domain Use Cases](/effective-dev-opensource/Effective-Office/6.1-domain-use-cases). For repository implementations and data access patterns, see [Data Layer & Repositories](/effective-dev-opensource/Effective-Office/6.2-data-layer-and-repositories).
+For detailed information about specific use case implementations, see[Domain Use Cases](Data and Domain Architecture/Domain Use Cases). For repository implementations and data access patterns, see [Data Layer and Repositories](Data and Domain Architecture/Data Layer and Repositories).
 
 Domain Architecture Overview
 ----------------------------
