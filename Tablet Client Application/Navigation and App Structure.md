@@ -95,4 +95,4 @@ State Management Pattern
 
 The application implements a unidirectional data flow pattern with centralized state management in each component:
 
-![state-management-pattern.svg](../media/tablet-client-application/navigation-and-app-structure/state-management-pattern.svg)
+![state-management-pattern.svg](media/tablet-client-application/navigation-and-app-structure/state-management-pattern.svg)

@@ -41,7 +41,7 @@ Slot Interaction Patterns
 
 The slot system handles various user interactions through the `SlotIntent` sealed interface, enabling different actions based on slot type and state.
 
-![slot-interaction-patterns.svg](../media/tablet-client-application/room-display-and-slot-management/slot-interaction-patterns.svg)
+![slot-interaction-patterns.svg](media/tablet-client-application/room-display-and-slot-management/slot-interaction-patterns.svg)
 
 **Interaction Behaviors:**
 
@@ -55,7 +55,7 @@ Real-time Update Mechanisms
 
 The slot system implements automatic updates to keep room availability current through timer-based refresh cycles and event-driven updates.
 
-![real-time-update-mechanims.svg](../media/tablet-client-application/room-display-and-slot-management/real-time-update-mechanims.svg)
+![real-time-update-mechanims.svg](media/tablet-client-application/room-display-and-slot-management/real-time-update-mechanims.svg)
 
 **Update Triggers:**
 

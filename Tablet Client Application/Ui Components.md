@@ -102,7 +102,7 @@ Component Integration Patterns
 
 UI components integrate with business logic through component state flows and intent handling patterns:
 
-![state-management-integration.svg](../media/tablet-client-application/ui-components/state-management-integration.svg)
+![state-management-integration.svg](media/tablet-client-application/ui-components/state-management-integration.svg)
 
 **Component-UI Integration Pattern**
 
