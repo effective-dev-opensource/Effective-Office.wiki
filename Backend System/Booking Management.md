@@ -12,7 +12,7 @@ The booking system uses a pluggable calendar provider architecture that allows d
 
 ### Calendar Provider Interface Design
 
-![calendar-provider-interface-design.svg](../media/backend-system/booking-managment/calendar-provider-interface-design.svg)
+![calendar-provider-interface-design.svg](media/backend-system/booking-managment/calendar-provider-interface-design.svg)
 
 Core Domain Model
 -----------------
@@ -21,7 +21,7 @@ The booking domain model represents workspace reservations with support for recu
 
 ### Booking Domain Structure
 
-![booking-domain-structure.svg](../media/backend-system/booking-managment/booking-domain-structure.svg)
+![booking-domain-structure.svg](media/backend-system/booking-managment/booking-domain-structure.svg)
 
 Google Calendar Integration
 ---------------------------
@@ -40,7 +40,7 @@ The `GoogleCalendarProvider` implements comprehensive Google Calendar integratio
 
 ### Google Calendar Event Flow
 
-![google-calendar-event-flow.svg](../media/backend-system/booking-managment/google-calendar-event-flow.svg)WorkspaceDomainServiceGoogle Calendar API
+![google-calendar-event-flow.svg](media/backend-system/booking-managment/google-calendar-event-flow.svg)WorkspaceDomainServiceGoogle Calendar API
 
 REST API Layer
 --------------
@@ -59,7 +59,7 @@ The booking API provides comprehensive CRUD operations with filtering, validatio
 
 ### Request/Response Data Flow
 
-![rest-api-data-flow.svg](../media/backend-system/booking-managment/rest-api-data-flow.svg)
+![rest-api-data-flow.svg](media/backend-system/booking-managment/rest-api-data-flow.svg)
 
 ### Exception Handling
 
@@ -80,7 +80,7 @@ The system uses layered DTOs for API communication, validation, and data transfo
 
 ### DTO Hierarchy
 
-![dto-hierarhy.svg](../media/backend-system/booking-managment/dto-hierarhy.svg)
+![dto-hierarhy.svg](media/backend-system/booking-managment/dto-hierarhy.svg)
 
 Booking Availability and Conflict Resolution
 --------------------------------------------
@@ -89,7 +89,7 @@ The system implements robust availability checking to prevent double-booking and
 
 ### Availability Checking Process
 
-![availability-checking-process.svg](../media/backend-system/booking-managment/availability-checking-process.svg)
+![availability-checking-process.svg](media/backend-system/booking-managment/availability-checking-process.svg)
 
 ### Overlap Detection Algorithm
 
@@ -106,6 +106,6 @@ The tablet client integrates with the booking system through mapped domain model
 
 ### Client-Side Booking Model
 
-![client-side-booking-model.svg](../media/backend-system/booking-managment/client-side-booking-model.svg)
+![client-side-booking-model.svg](media/backend-system/booking-managment/client-side-booking-model.svg)
 
 The `isEditable` flag controls whether users can modify bookings from the tablet interface, distinguishing between system-created bookings and external calendar events.

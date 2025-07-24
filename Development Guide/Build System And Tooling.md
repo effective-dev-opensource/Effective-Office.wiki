@@ -13,7 +13,7 @@ The Effective Office project uses Gradle as its primary build system with Kotlin
 Build System Architecture
 -------------------------
 
-![build-system-architecture.svg](../media/build-system-and-tooling/build-system-architecture.svg)
+![build-system-architecture.svg](media/build-system-and-tooling/build-system-architecture.svg)
 
 Gradle Configuration Structure
 ------------------------------
@@ -37,7 +37,7 @@ The build script includes global dependency resolution strategies and compiler c
 
 The `build-logic` module contains custom Gradle plugins and shared build configuration:
 
-![build-logic-module.svg](../media/build-system-and-tooling/build-logic-module.svg)
+![build-logic-module.svg](media/build-system-and-tooling/build-logic-module.svg)
 
 Multiplatform Configuration
 ---------------------------
@@ -46,7 +46,7 @@ The tablet client uses Kotlin Multiplatform to target both Android and iOS platf
 
 ### Platform Targets
 
-![platform-targets.svg](../media/build-system-and-tooling/platform-targets.svg)
+![platform-targets.svg](media/build-system-and-tooling/platform-targets.svg)
 
 The multiplatform configuration includes specific iOS framework settings:
 
@@ -73,7 +73,7 @@ The project uses multiple Gradle plugins for different aspects of the build proc
 
 ### Plugin Application Flow
 
-![plugins-application-flow.svg](../media/build-system-and-tooling/plugins-application-flow.svg)
+![plugins-application-flow.svg](media/build-system-and-tooling/plugins-application-flow.svg)
 
 Android Build Configuration
 ---------------------------
@@ -82,7 +82,7 @@ The Android-specific build configuration includes signing, build types, and appl
 
 ### Application Configuration
 
-![application-configuration.svg](../media/build-system-and-tooling/application-configuration.svg)
+![application-configuration.svg](media/build-system-and-tooling/application-configuration.svg)
 
 The Android configuration includes environment-based signing for release builds:
 
@@ -97,7 +97,7 @@ The project uses a modular dependency structure with clear separation between pl
 
 ### Dependency Categories
 
-![dependency-categories.svg](../media/build-system-and-tooling/dependency-categories.svg)
+![dependency-categories.svg](media/build-system-and-tooling/dependency-categories.svg)
 
 ### Module Dependencies
 
@@ -115,7 +115,7 @@ The project uses BuildKonfig to generate build-time configuration constants.
 
 ### BuildKonfig Configuration
 
-![buildkonfig-configuration.svg](../media/build-system-and-tooling/buildkonfig-configuration.svg)
+![buildkonfig-configuration.svg](media/build-system-and-tooling/buildkonfig-configuration.svg)
 
 The BuildKonfig plugin reads from `gradle.properties` and generates compile-time constants:
 

@@ -13,7 +13,7 @@ The notification system consists of three main components: Google Calendar webho
 Notification Architecture
 -------------------------
 
-![notifications-architecture.svg](../media/backend-system/notifications-and-real-time-updates/notifications-architecture.svg)
+![notifications-architecture.svg](media/backend-system/notifications-and-real-time-updates/notifications-architecture.svg)
 
 Google Calendar Push Notifications
 ----------------------------------
@@ -24,7 +24,7 @@ The backend receives webhook notifications from Google Calendar when events are 
 
 The notification endpoint at `/notifications` handles incoming Google Calendar webhooks:
 
-![webhook-processing.svg](../media/backend-system/notifications-and-real-time-updates/webhook-processing.svg)
+![webhook-processing.svg](media/backend-system/notifications-and-real-time-updates/webhook-processing.svg)
 
 The controller extracts channel information from request headers and fetches recently updated events within a 2-minute window. Events are deduplicated to prevent duplicate notifications.
 
@@ -48,7 +48,7 @@ The system uses Firebase Cloud Messaging to deliver push notifications to Androi
 
 The `ServerMessagingService` extends `FirebaseMessagingService` and processes incoming FCM messages:
 
-![android-client-message-handling.svg](../media/backend-system/notifications-and-real-time-updates/android-client-message-handling.svg)
+![android-client-message-handling.svg](media/backend-system/notifications-and-real-time-updates/android-client-message-handling.svg)
 
 The service extracts topic information from the message and emits it through a `Collector<String>` for downstream processing.
 
@@ -59,7 +59,7 @@ The tablet client implements a reactive update system that responds to both FCM 
 
 ### Update Flow Architecture
 
-![update-flow-architecture.svg](../media/backend-system/notifications-and-real-time-updates/update-flow-architecture.svg)
+![update-flow-architecture.svg](media/backend-system/notifications-and-real-time-updates/update-flow-architecture.svg)
 
 The `ResourceDisposerUseCase` manages the subscription lifecycle and applies a 2-second debounce to prevent excessive refresh operations.
 

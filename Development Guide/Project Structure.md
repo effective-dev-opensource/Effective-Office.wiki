@@ -17,7 +17,7 @@ Backend Module Structure
 
 The backend system is organized into three main layers: application, core modules, and feature modules. This structure follows clean architecture principles with clear dependency directions.
 
-![backend-project-strucuture.svg](../media/project-structure/backend-project-strucuture.svg)
+![backend-project-strucuture.svg](media/project-structure/backend-project-strucuture.svg)
 
 ### Backend Core Modules
 
@@ -45,7 +45,7 @@ Client Module Structure
 
 The tablet client follows a layered architecture with shared core modules and independent feature modules. Each feature module implements complete user workflows while depending on shared infrastructure.
 
-![client-module-structure.svg](../media/project-structure/client-module-structure.svg)
+![client-module-structure.svg](media/project-structure/client-module-structure.svg)
 
 ### Client Core Modules
 
@@ -70,7 +70,7 @@ Dependency Management
 
 The project uses Gradle Version Catalogs for centralized dependency management. All versions and library definitions are consolidated in a single TOML file, promoting consistency across modules.
 
-![dependency-managment.svg](../media/project-structure/dependency-managment.svg)
+![dependency-managment.svg](media/project-structure/dependency-managment.svg)
 
 ### Key Version Definitions
 
@@ -88,7 +88,7 @@ Build System Architecture
 
 The project uses a custom build logic system with convention plugins to standardize module configuration and reduce build script duplication.
 
-![build-system-architecture.svg](../media/project-structure/build-system-architecture.svg)
+![build-system-architecture.svg](media/project-structure/build-system-architecture.svg)
 
 ### Convention Plugin Features
 
@@ -106,7 +106,7 @@ Dependency Injection Architecture
 
 The project uses Koin for dependency injection in the client and Spring's built-in DI for the backend. The client side organizes dependencies into feature-specific modules that can be composed together.
 
-![dependency-injection-architecture.svg](../media/project-structure/dependency-injection-architecture.svg)
+![dependency-injection-architecture.svg](media/project-structure/dependency-injection-architecture.svg)
 
 ### Use Case Composition Pattern
 

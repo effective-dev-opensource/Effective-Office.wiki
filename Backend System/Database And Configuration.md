@@ -12,7 +12,7 @@ The system uses PostgreSQL as the primary database with Flyway for schema migrat
 
 ### Core Database Schema
 
-![core-database-schema.svg](../media/backend-system/database-and-configuration/core-database-schema.svg)
+![core-database-schema.svg](media/backend-system/database-and-configuration/core-database-schema.svg)
 
 The schema supports the core office management features with workspace organization, user management, and calendar integration. The `calendar_ids` table maps workspaces to external calendar systems, while `calendar_channels` manages Google Calendar push notification subscriptions.
 
@@ -34,7 +34,7 @@ Database Configuration
 
 ### Connection Configuration
 
-![connection-configuration.svg](../media/backend-system/database-and-configuration/connection-configuration.svg)
+![connection-configuration.svg](media/backend-system/database-and-configuration/connection-configuration.svg)
 
 ### Connection Pool Settings
 
@@ -61,7 +61,7 @@ Application Configuration Management
 
 ### Configuration Profile Structure
 
-![configuration-profile-structure.svg](../media/backend-system/database-and-configuration/configuration-profile-structure.svg)
+![configuration-profile-structure.svg](media/backend-system/database-and-configuration/configuration-profile-structure.svg)
 
 ### Environment Variable Integration
 
@@ -83,7 +83,7 @@ Google Calendar Configuration
 
 ### Calendar Provider Configuration
 
-![calendar-provider-configuration.svg](../media/backend-system/database-and-configuration/calendar-provider-configuration.svg)
+![calendar-provider-configuration.svg](media/backend-system/database-and-configuration/calendar-provider-configuration.svg)
 
 ### Google Calendar Properties
 

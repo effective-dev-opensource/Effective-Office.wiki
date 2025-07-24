@@ -12,7 +12,7 @@ The workspace module follows a layered architecture with clear separation betwee
 
 **Workspace Module Architecture**
 
-![workspace-module-architecture.svg](../media/backend-system/workspace-managment/workspace-module-architecture.svg)
+![workspace-module-architecture.svg](media/backend-system/workspace-managment/workspace-module-architecture.svg)
 
 Data Model Structure
 --------------------
@@ -21,7 +21,7 @@ The workspace system is built around several core entities that represent the ph
 
 **Entity Relationship Diagram**
 
-![entity-relationship-diagram.svg](../media/backend-system/workspace-managment/entity-relationship-diagram.svg)
+![entity-relationship-diagram.svg](media/backend-system/workspace-managment/entity-relationship-diagram.svg)
 
 ### Core Entities
 
@@ -39,7 +39,7 @@ The `WorkspaceController` exposes the following REST endpoints for workspace ope
 
 **API Endpoint Structure**
 
-![api-endpoint-structure.svg](../media/backend-system/workspace-managment/api-endpoint-structure.svg)
+![api-endpoint-structure.svg](media/backend-system/workspace-managment/api-endpoint-structure.svg)
 
 ### Primary Endpoints
 
@@ -58,7 +58,7 @@ The `WorkspaceService` implements the `WorkspaceDomainService` interface and pro
 
 **Service Operations Flow**
 
-![service-operations-flow.svg](../media/backend-system/workspace-managment/service-operations-flow.svg)
+![service-operations-flow.svg](media/backend-system/workspace-managment/service-operations-flow.svg)
 
 ### Key Service Methods
 
@@ -78,7 +78,7 @@ The workspace module integrates with the booking system through calendar ID mapp
 
 **Calendar Integration Architecture**
 
-![calendar-integration.svg](../media/backend-system/workspace-managment/calendar-integration.svg)
+![calendar-integration.svg](media/backend-system/workspace-managment/calendar-integration.svg)
 
 The `CalendarIdRepository` maintains the mapping between workspace UUIDs and Google Calendar IDs, enabling the booking system to create events in the correct calendar for each workspace.
 
@@ -89,7 +89,7 @@ Workspaces track available equipment and amenities through the utility system:
 
 **Utility Association Model**
 
-![utitlity-association-model.svg](../media/backend-system/workspace-managment/utitlity-association-model.svg)
+![utitlity-association-model.svg](media/backend-system/workspace-managment/utitlity-association-model.svg)
 
 The `count` field in `WorkspaceUtilityEntity` tracks quantity of each utility type per workspace, added in database migration V2.
 

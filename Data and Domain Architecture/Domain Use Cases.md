@@ -15,7 +15,7 @@ Use Case Architecture Overview
 
 The domain use cases are structured in a layered architecture where use cases coordinate between repositories and implement business rules.
 
-![usecase-architecture-overview.svg](../media/data%26domain-architecture/domain-use-cases/usecase-architecture-overview.svg)
+![usecase-architecture-overview.svg](media/data%26domain-architecture/domain-use-cases/usecase-architecture-overview.svg)
 
 Booking Management Use Cases
 ----------------------------
@@ -26,7 +26,7 @@ The booking use cases handle the core business operations for managing room rese
 
 The `DeleteBookingUseCase` demonstrates the typical pattern used across booking operations:
 
-![deletebookingusecase-implementation.svg](../media/data%26domain-architecture/domain-use-cases/deletebookingusecase-implementation.svg)
+![deletebookingusecase-implementation.svg](media/data%26domain-architecture/domain-use-cases/deletebookingusecase-implementation.svg)
 
 The use case implements optimistic updates by immediately marking the event as loading in the local repository, attempting the network operation, and either completing the deletion or rolling back to the original state on failure.
 
@@ -37,7 +37,7 @@ Room Selection and Management
 
 The `SelectRoomUseCase` implements intelligent room selection based on availability and capacity matching:
 
-![select-room-usecase-logic.svg](../media/data%26domain-architecture/domain-use-cases/select-room-usecase-logic.svg)
+![select-room-usecase-logic.svg](media/data%26domain-architecture/domain-use-cases/select-room-usecase-logic.svg)
 
 The selection algorithm prioritizes rooms that are immediately available and have similar capacity to the current room, with fallback logic for finding the nearest available time slot.
 
@@ -48,7 +48,7 @@ Real-time Update Management
 
 The `UpdateUseCase` manages automatic data refresh timing based on upcoming events:
 
-![update-usecase.svg](../media/data%26domain-architecture/domain-use-cases/update-usecase.svg)
+![update-usecase.svg](media/data%26domain-architecture/domain-use-cases/update-usecase.svg)
 
 The use case calculates optimal update intervals by finding the minimum time until the next significant event change (either an event starting or ending), ensuring the UI stays synchronized with real-time booking changes.
 
@@ -68,7 +68,7 @@ The domain use cases are organized through a comprehensive dependency injection 
 
 The `RoomInfoUseCase` serves as a central coordinator that aggregates multiple data sources:
 
-![room-info-usecase.svg](../media/data%26domain-architecture/domain-use-cases/room-info-usecase.svg)
+![room-info-usecase.svg](media/data%26domain-architecture/domain-use-cases/room-info-usecase.svg)
 
 This composition pattern allows the `RoomInfoUseCase` to provide comprehensive room information by coordinating multiple specialized use cases.
 
