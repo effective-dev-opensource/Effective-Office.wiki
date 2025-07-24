@@ -16,6 +16,7 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 - [Core Features](Core-Features) - Overview of the main features including room booking, real-time status display, and fast booking
 - [Data & Domain Architecture](Data-and-Domain-Architecture) - Details about the domain layer architecture, use case patterns, and data flow
 - [Deployment & Operations](Deployment-and-Operations) - Information about deployment strategies, operational procedures, and production environment setup
+  - [Docker Deployment](Docker-Deployment) - Details about containerized deployment architecture using Docker and Docker Compose
 
 ## Documentation Structure
 
