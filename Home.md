@@ -17,6 +17,7 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 - [Data & Domain Architecture](Data-and-Domain-Architecture) - Details about the domain layer architecture, use case patterns, and data flow
 - [Deployment & Operations](Deployment-and-Operations) - Information about deployment strategies, operational procedures, and production environment setup
   - [Docker Deployment](Docker-Deployment) - Details about containerized deployment architecture using Docker and Docker Compose
+  - [Configuration Management](Configuration-Management) - Information about application configuration patterns and environment variable management
 
 ## Documentation Structure
 

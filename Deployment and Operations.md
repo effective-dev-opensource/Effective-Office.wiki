@@ -3,7 +3,7 @@ Deployment & Operations
 
 This document covers the deployment strategies, operational procedures, and production environment setup for the Effective Office system. It details the containerized deployment architecture, environment configuration management, monitoring setup, and ongoing operational tasks required to maintain the system in production.
 
-For detailed information about individual Docker service configurations, see [Docker Deployment](Docker-Deployment). For application configuration patterns and environment variable management, see [Configuration Management](/effective-dev-opensource/Effective-Office/7.2-configuration-management).
+For detailed information about individual Docker service configurations, see [Docker Deployment](Docker-Deployment). For application configuration patterns and environment variable management, see [Configuration Management](Configuration-Management).
 
 Deployment Architecture Overview
 -------------------------------
