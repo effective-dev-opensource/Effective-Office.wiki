@@ -22,6 +22,7 @@ The Effective Office system provides three primary features centered around meet
 
 Room Booking Workflow
 ---------------------
+For detailed information, see [Room Booking Workflow](Core-Features/Room-Booking-Workflow).
 
 The room booking system handles the complete lifecycle of meeting room reservations through a coordinated flow between the tablet client and backend services.
 
@@ -48,6 +49,7 @@ The `GoogleCalendarProvider.checkBookingAvailability()` method implements confli
 
 Real-time Availability System
 -----------------------------
+For detailed information, see [Real-time Availability System](Core-Features/Real-time-Availability-Workflow).
 
 The system maintains live room status through a combination of periodic updates, push notifications, and reactive state management in the tablet client.
 
@@ -79,6 +81,7 @@ The update process follows this pattern in `MainComponent.setupEventListeners()`
 
 Fast Booking Feature
 --------------------
+For detailed information, see [Fast Booking Feature](Core-Features/Fast-Booking-System).
 
 The fast booking feature provides streamlined room reservation for immediate use, optimizing for speed and minimal user interaction.
 

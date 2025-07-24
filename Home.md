@@ -22,6 +22,9 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 
 ### Features and Implementation
 - [Core Features](Core-Features) - Overview of the main features including room booking, real-time status display, and fast booking
+  - [Room Booking Workflow](Room-Booking-Workflow) - Information about the end-to-end process for booking meeting rooms
+  - [Real-time Availability System](Real-time-Availability-Workflow) - Information about live updates of room availability and booking changes
+  - [Fast Booking Feature](Fast-Booking-System) - Information about streamlined interface for immediate room reservations
 - [Data & Domain Architecture](Data-and-Domain-Architecture) - Details about the domain layer architecture, use case patterns, and data flow
   - [Domain Use Cases](Domain-Use-Cases) - Information about business logic implementation and use case patterns in the tablet client
   - [Data Layer & Repository](Data-Layer-and-Repository) - Information about data access layer architecture, repository pattern implementations, and data coordination strategies
