@@ -10,7 +10,7 @@ Configuration Architecture Overview
 
 The Effective Office system uses a layered configuration approach with Spring Boot profiles, environment variables, and external credential files. Configuration is separated into application-level settings, feature-specific configurations, and deployment-specific overrides.
 
-![configuration-architecture-overview.svg](media/deployment-and-operations/configuration-managment/configuration-architecture-overview.svg)
+![configuration-architecture-overview.svg](../media/deployment-and-operations/configuration-managment/configuration-architecture-overview.svg)
 
 Application Configuration Structure
 -----------------------------------
@@ -34,7 +34,7 @@ The main application configuration is defined in `application.yml` with modular 
 
 The system extensively uses environment variables for deployment flexibility:
 
-![environment-variable-configuration.svg](media/deployment-and-operations/configuration-managment/environment-variable-configuration.svg)
+![environment-variable-configuration.svg](../media/deployment-and-operations/configuration-managment/environment-variable-configuration.svg)
 
 Database Configuration
 ----------------------
@@ -78,7 +78,7 @@ Google Calendar integration uses conditional configuration based on the `calenda
 
 The `GoogleCalendarConfig` class provides conditional bean creation:
 
-![google-calendar-bean-configuration.svg](media/deployment-and-operations/configuration-managment/google-calendar-bean-configuration.svg)
+![google-calendar-bean-configuration.svg](../media/deployment-and-operations/configuration-managment/google-calendar-bean-configuration.svg)
 
 Notification Configuration
 --------------------------
@@ -103,7 +103,7 @@ Deployment Configuration
 
 Docker Compose orchestrates the complete application stack with environment-based configuration.
 
-![service-configuration.svg](media/deployment-and-operations/configuration-managment/service-configuration.svg)
+![service-configuration.svg](../media/deployment-and-operations/configuration-managment/service-configuration.svg)
 
 ### Key Deployment Settings
 

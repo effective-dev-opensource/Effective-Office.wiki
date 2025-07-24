@@ -10,7 +10,7 @@ Deployment Architecture Overview
 
 The Effective Office system uses Docker Compose to orchestrate multiple services across development and production environments. The deployment strategy separates application logic, database services, and reverse proxy functionality into distinct containers.
 
-![docker-deployment.svg](media/deployment-and-operations/docker-deployment/docker-deployment.svg)
+![docker-deployment.svg](../media/deployment-and-operations/docker-deployment/docker-deployment.svg)
 
 Container Services Configuration
 --------------------------------
@@ -67,7 +67,7 @@ Network Architecture
 
 The deployment uses two network configurations to isolate environments and enable external access:
 
-![network-architecture.svg](media/deployment-and-operations/docker-deployment/network-architecture.svg)
+![network-architecture.svg](../media/deployment-and-operations/docker-deployment/network-architecture.svg)
 
 Network configuration from Docker Compose:
 
@@ -82,7 +82,7 @@ Automated Deployment Process
 
 The build system provides automated deployment tasks that handle JAR compilation, file transfer, and remote deployment coordination.
 
-![deployment-tasks-architecture.svg](media/deployment-and-operations/docker-deployment/deployment-tasks-architecture.svg)
+![deployment-tasks-architecture.svg](../media/deployment-and-operations/docker-deployment/deployment-tasks-architecture.svg)
 
 ### Deployment Commands
 
