@@ -19,6 +19,9 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
   - [Docker Deployment](Docker-Deployment) - Details about containerized deployment architecture using Docker and Docker Compose
   - [Configuration Management](Configuration-Management) - Information about application configuration patterns and environment variable management
 
+### Development
+- [Development Guide](Development-Guide) - Information about project setup, architectural patterns, development workflows, and contribution guidelines
+
 ## Documentation Structure
 
 The documentation is organized into several main sections:
