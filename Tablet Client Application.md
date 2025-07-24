@@ -7,7 +7,7 @@ Purpose and Scope
 
 This document covers the overall architecture, structure, and configuration of the Effective Office tablet client application. This is a Compose Multiplatform application that serves as the primary interface for office room management, allowing users to view room availability, create bookings, and manage meeting spaces.
 
-For detailed information about specific application features, see [Navigation & App Structure](/effective-dev-opensource/Effective-Office/4.1-navigation-and-app-structure), [Room Display & Slot Management](/effective-dev-opensource/Effective-Office/4.2-room-display-and-slot-management), and [Booking Features](/effective-dev-opensource/Effective-Office/4.3-booking-features). For UI implementation details, see [UI Components](/effective-dev-opensource/Effective-Office/4.4-ui-components). For platform-specific configurations, see [iOS Integration](/effective-dev-opensource/Effective-Office/4.5-ios-integration).
+For detailed information about specific application features, see [Navigation & App Structure](Navigation-and-App-Structure), [Room Display & Slot Management](Room-Display-and-Slot-Managment), and [Booking Features](Booking-Features). For UI implementation details, see [UI Components](Ui-Components). For platform-specific configurations, see [iOS Integration](IOS-Integration).
 
 Technology Stack
 ----------------
