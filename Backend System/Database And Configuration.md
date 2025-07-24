@@ -81,6 +81,8 @@ Global project settings are defined in `gradle.properties`:
 Google Calendar Configuration
 -----------------------------
 
+For comprehensive instructions on setting up Google Workspace and Google Calendar integration for your organization, see [Google Workspace & Calendar Integration](../Google-Workspace-and-Calendar-Integration).
+
 ### Calendar Provider Configuration
 
 ![calendar-provider-configuration.svg](media/backend-system/database-and-configuration/calendar-provider-configuration.svg)

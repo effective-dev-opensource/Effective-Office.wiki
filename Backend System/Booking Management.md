@@ -26,7 +26,7 @@ The booking domain model represents workspace reservations with support for recu
 Google Calendar Integration
 ---------------------------
 
-The `GoogleCalendarProvider` implements comprehensive Google Calendar integration with availability checking, event conversion, and workspace calendar mapping.
+The `GoogleCalendarProvider` implements comprehensive Google Calendar integration with availability checking, event conversion, and workspace calendar mapping. For detailed instructions on setting up Google Workspace and Google Calendar for your organization, see [Google Workspace & Calendar Integration](../Google-Workspace-and-Calendar-Integration).
 
 ### Key Integration Features
 

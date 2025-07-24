@@ -28,6 +28,7 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 - [Deployment & Operations](Deployment-and-Operations) - Information about deployment strategies, operational procedures, and production environment setup
   - [Docker Deployment](Docker-Deployment) - Details about containerized deployment architecture using Docker and Docker Compose
   - [Configuration Management](Configuration-Management) - Information about application configuration patterns and environment variable management
+  - [Google Workspace & Calendar Integration](Google-Workspace-and-Calendar-Integration) - Comprehensive guide for setting up Google Workspace and Google Calendar with the system
 
 ### Development
 - [Development Guide](Development-Guide) - Information about project setup, architectural patterns, development workflows, and contribution guidelines

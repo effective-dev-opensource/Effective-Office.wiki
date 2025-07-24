@@ -3,7 +3,7 @@ Deployment & Operations
 
 This document covers the deployment strategies, operational procedures, and production environment setup for the Effective Office system. It details the containerized deployment architecture, environment configuration management, monitoring setup, and ongoing operational tasks required to maintain the system in production.
 
-For detailed information about individual Docker service configurations, see [Docker Deployment](Docker-Deployment). For application configuration patterns and environment variable management, see [Configuration Management](Configuration-Management).
+For detailed information about individual Docker service configurations, see [Docker Deployment](Docker-Deployment). For application configuration patterns and environment variable management, see [Configuration Management](Configuration-Management). For comprehensive instructions on setting up Google Workspace and Google Calendar integration, see [Google Workspace & Calendar Integration](Google-Workspace-and-Calendar-Integration).
 
 Deployment Architecture Overview
 -------------------------------
