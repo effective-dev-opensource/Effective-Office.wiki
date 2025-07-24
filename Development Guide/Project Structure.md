@@ -10,7 +10,7 @@ Overall Project Organization
 
 The Effective Office codebase is organized as a multi-module Gradle project with clear separation between backend and client systems. The project follows a feature-based modular architecture where each major functionality is isolated into its own module.
 
-![overall-project-organization.svg](../media/project-structure/overall-project-organization.svg)
+![overall-project-organization.svg](media/project-structure/overall-project-organization.svg)
 
 Backend Module Structure
 ------------------------

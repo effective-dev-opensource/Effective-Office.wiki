@@ -10,10 +10,10 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 
 ### Components
 - [Backend System](Backend-System) - Details about the Spring Boot backend application, REST APIs, and core business logic
-  - [Booking Management](Backend-System/Booking-Management) - Information about room and workspace reservation functionality
-  - [Workspace Management](Backend-System/Workspace-Management) - Information about workspace organization and tracking
-  - [Database & Configuration](Backend-System/Database-And-Configuration) - Information about database schema and application configuration
-  - [Notifications & Real-time Updates](Backend-System/Notifications-and-Real-time-Updates) - Information about push notifications and real-time synchronization
+  - [Booking Management](Booking-Management) - Information about room and workspace reservation functionality
+  - [Workspace Management](Workspace-Management) - Information about workspace organization and tracking
+  - [Database & Configuration](Database-And-Configuration) - Information about database schema and application configuration
+  - [Notifications & Real-time Updates](Notifications-and-Real-time-Updates) - Information about push notifications and real-time synchronization
 - [Tablet Client Application](Tablet-Client-Application) - Information about the Compose Multiplatform tablet client application
 
 ### Features and Implementation
