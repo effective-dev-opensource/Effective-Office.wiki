@@ -35,6 +35,7 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 
 ### Development
 - [Development Guide](Development-Guide) - Information about project setup, architectural patterns, development workflows, and contribution guidelines
+- [Getting Started with Effective Office](Development-Guide/Getting-Started-with-Effective-Office) - Comprehensive guide for setting up and running the Effective Office project for local development
 - [Project Structure](Project-Structure) - Comprehensive overview of the codebase organization, module structure, and dependency management
 - [Build System & Tooling](Build-System-And-Tooling) - Information about Gradle configuration, multiplatform setup, and development tooling
 
