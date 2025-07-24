@@ -19,7 +19,6 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
   - [Room Display and Slot Managment](Room-Display-and-Slot-Managment) - Information about room display and time slot management system
   - [Booking Features](Booking-Features) - Information about booking-related features including booking editor, fast booking, and room release
   - [UI Components](Ui-Components) - Information about reusable UI components, date/time pickers, modal dialogs, and design system
-  - [iOS Integration](IOS-Integration) - Information about iOS-specific implementation and integration aspects
 
 ### Features and Implementation
 - [Core Features](Core-Features) - Overview of the main features including room booking, real-time status display, and fast booking
