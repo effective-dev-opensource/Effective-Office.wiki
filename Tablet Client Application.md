@@ -29,11 +29,11 @@ Application Architecture
 
 ### Overall Structure
 
-![overall-structure.svg](tablet-client/overall-structure.svg)
+![overall-structure.svg](media/tablet-client/overall-structure.svg)
 
 ### Component Hierarchy and Navigation
 
-![component-hierachy-and-navigation.svg](tablet-client/component-hierachy-and-navigation.svg)
+![component-hierachy-and-navigation.svg](media/tablet-client/component-hierachy-and-navigation.svg)
 
 
 The navigation system uses **Decompose** for component-based navigation, with a main stack for primary screens and a slot navigation system for modal overlays.
