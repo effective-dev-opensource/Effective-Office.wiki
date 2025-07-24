@@ -15,6 +15,7 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
 ### Features and Implementation
 - [Core Features](Core-Features) - Overview of the main features including room booking, real-time status display, and fast booking
 - [Data & Domain Architecture](Data-and-Domain-Architecture) - Details about the domain layer architecture, use case patterns, and data flow
+- [Deployment & Operations](Deployment-and-Operations) - Information about deployment strategies, operational procedures, and production environment setup
 
 ## Documentation Structure
 
@@ -25,5 +26,6 @@ The documentation is organized into several main sections:
 3. **Tablet Client Application** - Information about the client-side implementation, UI components, and user interactions
 4. **Core Features** - Detailed descriptions of the main system features and their implementations
 5. **Data & Domain Architecture** - In-depth information about the domain models, business logic, and data flow patterns
+6. **Deployment & Operations** - Details about deployment strategies, operational procedures, and production environment setup
 
 Each section contains detailed information about specific aspects of the system, including diagrams, code examples, and implementation details.
