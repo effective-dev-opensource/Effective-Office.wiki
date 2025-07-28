@@ -3,7 +3,7 @@ Development Guide
 
 This guide provides essential information for developers working on the Effective Office system. It covers project setup, architectural patterns, development workflows, and contribution guidelines. This document focuses on the practical aspects of development rather than detailed system architecture.
 
-For a comprehensive guide on setting up and running the project for local development, see [Getting Started with Effective Office](Development%20Guide/Getting%20Started%20with%20Effective%20Office.md). For detailed information about module organization and dependency management, see [Project Structure](Development%20Guide/Project%20Structure.md). For comprehensive build system configuration and tooling setup, see [Build System & Tooling](Build System & Tooling). For system architecture details, see [System Architecture](System Architecture).
+For a comprehensive guide on setting up and running the project for local development, see [Getting Started with Effective Office](Development Guide/Getting Started with Effective Office). For detailed information about module organization and dependency management, see [Project Structure](Development%20Guide/Project%20Structure.md). For comprehensive build system configuration and tooling setup, see [Build System & Tooling](Build System & Tooling). For system architecture details, see [System Architecture](System Architecture).
 
 Project Overview
 ----------------
