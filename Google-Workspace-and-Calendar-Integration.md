@@ -184,4 +184,4 @@ Optionally, use the [Admin SDK Directory API](https://developers.google.com/admi
 
 For information about calendar integration configuration in the application, see [Configuration Management](Configuration-Management#calendar-integration-configuration).
 
-For details about calendar subscription management and webhook setup, see [Deployment & Operations](../Deployment-and-Operations#calendar-subscription-management).
+For details about calendar subscription management and webhook setup, see [Deployment & Operations](Deployment-and-Operations#calendar-subscription-management).
