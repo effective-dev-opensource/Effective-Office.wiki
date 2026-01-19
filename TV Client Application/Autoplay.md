@@ -33,6 +33,12 @@ Navigation Flow
 Content Categories
 ------------------
 
+
+
+
+
+
+
 ![content-categories.svg](media/tv-client-application/autoplay/content-categories.svg)
 
 | Category | Feature Component | Content |
