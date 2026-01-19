@@ -19,8 +19,16 @@ Welcome to the Effective Office documentation wiki. This wiki contains comprehen
   - [Room Display and Slot Managment](Room-Display-and-Slot-Managment) - Information about room display and time slot management system
   - [Booking Features](Booking-Features) - Information about booking-related features including booking editor, fast booking, and room release
   - [UI Components](Ui-Components) - Information about reusable UI components, date/time pickers, modal dialogs, and design system
+- [TV Client Application](TV-Client-Application) - Compose Multiplatform signage client (overview + autoplay)
+  - [Autoplay and Story Engine](Autoplay) - Playlist orchestration, story engine, remote control lifecycle
+  - [Data Integration Architecture](Data-Integration-Architecture) - HTTP pipelines, repositories, caching, DI
+  - [UI Components (TV)](Ui-Components) - Focus-aware design system, remote control inputs, TV-specific theming
+- [SMS Router Client Application](SMS-Router-Client-Application) - Android SMS forwarding client
+  - [Architecture and Data Flow](Architecture-and-Data-Flow) - Clean architecture layers, SmsReceiver, use cases
+  - [Webhook Mapping and Retry Strategy](Webhook-Mapping-and-Retry-Strategy) - Payload mapping, retry policy, logging
+  - [UI Components (SMS Router)](SUI-Components) - Compose settings/messages screens, permission handling
 
-### Features and Implementation
+### Tablet Features and Implementation
 - [Core Features](Core-Features) - Overview of the main features including room booking, real-time status display, and fast booking
   - [Room Booking Workflow](Room-Booking-Workflow) - Information about the end-to-end process for booking meeting rooms
   - [Real-time Availability System](Real-time-Availability-Workflow) - Information about live updates of room availability and booking changes

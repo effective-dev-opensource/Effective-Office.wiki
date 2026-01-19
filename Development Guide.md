@@ -12,6 +12,8 @@ The Effective Office system is a multiplatform office management application con
 
 *   **Backend**: Spring Boot application with modular architecture
 *   **Tablet Client**: Compose Multiplatform application for tablet devices
+*   **TV Client**: Compose Multiplatform application for corporate information display on office televisions
+*   **SMS Router**: Android client for SMS interception and webhook forwarding
 *   **Shared Infrastructure**: Common build logic and configuration
 
 Module Architecture
@@ -149,9 +151,14 @@ Common Development Tasks
 
     ./gradlew :backend:app:bootRun
 
-**Client (Android):**
+**Tablet client (Android):**
 
     ./gradlew :clients:tablet:composeApp:installDebug
+
+**TV Client (Android):**
+
+    ./gradlew :clients:tv:composeApp:run 
+
 
 ### Database Operations
 

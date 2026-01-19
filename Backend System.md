@@ -1,10 +1,7 @@
 Backend System
 ==============
 
-The backend system is a Spring Boot application that provides REST APIs and core business logic for the Effective Office
-platform. It handles room booking management, workspace administration, user authentication, and real-time notifications
-through Google Calendar integration. This document covers the backend architecture, module organization, core services,
-and deployment configuration.
+The backend system is a Spring Boot application that provides REST APIs and core business logic for the Effective Office platform. It serves as the central API hub between client applications (tablet, TV, SMS router) and external services, providing RESTful APIs for workspace booking, user management, notifications, and corporate information display.
 
 For information about specific features like booking workflows,
 see [Booking Management](Backend System/Booking Management). For deployment strategies
@@ -34,14 +31,21 @@ responsibility and well-defined interfaces.
 
 ### Feature Modules
 
-| Module                  | Purpose                       | Key APIs                     |
-|-------------------------|-------------------------------|------------------------------|
-| `user`                  | User management and profiles  | User CRUD operations         |
-| `authorization`         | Authentication and security   | JWT token management         |
-| `booking:core`          | Room booking functionality    | Booking CRUD, availability   |
-| `workspace`             | Room and workspace management | Workspace CRUD, room details |
-| `calendar-subscription` | Real-time calendar sync       | Notification subscriptions   |
-| `notifications`         | Push notification system      | FCM integration              |
+| Module                  | Purpose                       | Key APIs                                                       |
+|-------------------------|-------------------------------|----------------------------------------------------------------|
+| `user`                  | User management and profiles  | User CRUD operations                                           |
+| `authorization`         | Authentication and security   | JWT token management                                           |
+| `booking:core`          | Room booking functionality    | Booking CRUD, availability                                     |
+| `workspace`             | Room and workspace management | Workspace CRUD, room details                                   |
+| `calendar-subscription` | Real-time calendar sync       | Notification subscriptions                                     |
+| `notifications`         | Push notification system      | FCM integration                                                |
+| `duolingo`              | Duolingo Integration          | Duolingo user data retrieval, public API integration           |
+| `leader-id`             | LeaderId Integration          | LeaderId event retrieval, event search                         |
+| `photo-saver:core`      | Photo Synchronization         | Automated photo sync, reaction-based filtering, scheduled sync |
+| `photo-saver`           | Mattermost Provider           | Mattermost API integration, post retrieval, file downloads     |
+| `photos`                | Photo Retrieval               | Photo retrieval API, pagination support                        |
+| `sport`                 | Sport Tracking                | Sport activity tracking                                        |
+| `feature:teammates`     | Teammate Management           | Teammate data retrieval, score tracking, active filtering      |
 
 Technology Stack and Configuration
 ----------------------------------
@@ -87,6 +91,12 @@ systems.
 The `CalendarSubscriptionScheduler` maintains Google Calendar notification subscriptions that expire every 7 days.
 
 ![calendar-subscription-scheduler.svg](media/backend-system/calendar-subscription-scheduler.svg)
+
+### Photo Saver Scheduler
+
+The `PhotoSyncScheduler` automatically synchronizes photos from Mattermost to Synology NAS at configurable intervals.
+
+![photo-saver-scheduler.svg](media/backend-system/photo-saver-scheduler.svg)
 
 Error Handling
 --------------

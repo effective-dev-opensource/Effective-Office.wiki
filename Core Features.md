@@ -8,13 +8,15 @@ For information about the overall system architecture, see [System Architecture]
 Feature Overview
 ----------------
 
-The Effective Office system provides three primary features centered around meeting room management:
+The Effective Office system now spans meeting room automation, ambient signage, and SMS-based alert routing:
 
 | Feature | Purpose | Primary Components |
 |---------|---------|-------------------|
 | **Room Booking** | Create, modify, and delete meeting room reservations | `GoogleCalendarProvider`, `BookingEditorComponent` |
 | **Real-time Status Display** | Show current room availability and upcoming events | `MainComponent`, `SlotComponent` |
 | **Fast Booking** | Quick reservation for immediate room needs | `FastBookingComponent`, availability checking |
+| **Ambient Signage** | Autoplay playlists for birthdays, events, photo slideshows, and Mattermost alerts | `StoryEngine`, `AutoplayController`, `LeaderIdView` |
+| **SMS → Chat Escalation** | Forward SIM-based alerts into Mattermost/Telegram with retries | `SmsReceiver`, `ForwardSmsUseCase`, `SmsApiServiceImpl` |
 
 **Core Feature Flow Architecture**
 
@@ -143,3 +145,28 @@ When a user deletes an event from any component, the system coordinates updates:
 6.  **All subscribed components** refresh their data automatically
 
 This pattern ensures that room status, time slots, and availability information remain synchronized across all UI components without explicit coupling.
+
+Ambient Signage Experiences
+---------------------------
+See [TV Client Application](TV%20Client/README.md) for full details.
+
+The signage stack consumes backend configuration plus external sources (Notion, Duolingo, Leader ID) and renders them as story cards. Key behaviors:
+
+* `StoryEngine` selects the next story based on freshness, priority, and playlist definitions downloaded from the backend.
+* `AutoplayController` orchestrates crossfade transitions, remote-control commands (pause, skip), and urgent Mattermost interruptions.
+* Data pipelines fetch and cache upstream responses via Retrofit/OkHttp clients, normalize them into domain models, and expose flows to the UI layer.
+* QR overlays (Leader ID) and photo slideshows leverage ZXing and Coil with AVIF/SVG support.
+
+SMS Router Escalation Flow
+--------------------------
+See [SMS Router](../SMS%20Router/README.md).
+
+Operations teams can drop inexpensive Android devices with SIM cards into meeting rooms or remote sites. The SMS router app:
+
+1. Listens for `Telephony.Sms.Intents.SMS_RECEIVED_ACTION` broadcasts.
+2. Maps the message to the configured webhook type (Mattermost or Telegram) using `SmsDataDtoMapper`.
+3. Calls `SmsApiServiceImpl` (Ktor HTTP client) with bearer authorization headers and JSON payloads.
+4. Records delivery attempts in Room so the Compose diagnostics screen can show success/failure per SIM slot.
+5. Retries up to three times before flagging manual intervention.
+
+These escalations complement calendar-triggered push notifications, ensuring that outages on Wi-Fi or Google webhooks can still reach operators through cellular networks.
