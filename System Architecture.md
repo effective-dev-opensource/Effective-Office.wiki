@@ -13,9 +13,10 @@ see [Deployment & Operations](/effective-dev-opensource/Effective-Office/7-deplo
 Overall System Design
 ---------------------
 
-The Effective Office system follows a client-server architecture designed for office resource management, specifically
-focused on meeting room booking and availability tracking. The system consists of a Spring Boot backend providing REST
-APIs and a Compose Multiplatform tablet client application.
+The Effective Office system follows a client-server architecture designed for office resource management and ambient
+communications. A Spring Boot backend exposes REST APIs that power Compose Multiplatform tablet clients (booking), an
+Android TV signage client, and Android-based SMS router devices. Each client consumes the same domain models and
+messaging pipelines while targeting a dedicated user journey.
 
 ### High-Level Architecture
 
@@ -45,18 +46,27 @@ The system centers around key domain entities that represent the business logic:
 Client Application Architecture
 -------------------------------
 
+### Tablet Client
+
 The tablet client uses Compose Multiplatform with a modular, feature-based architecture. It implements the MVI pattern
 with Decompose for navigation and state management.
 
-### Client Module Structure
-
 ![client-module-structure.svg](media/client-module-structure.svg)
 
-### UI Component Architecture
-
-The client implements a reusable component system for room status display and booking interactions:
-
 ![ui-components-architecture.svg](media/ui-components-architecture.svg)
+
+### TV Client
+
+The Android TV application focuses on autoplay playlists, Notion/Duolingo/Leader ID data
+pipelines, and remote-control friendly UI built with Jetpack Compose for TV, Hilt, Retrofit, Coil, and ZXing for QR
+generation. Its Story Engine consumes the same backend APIs for configuration while maintaining independent scheduling
+logic.
+
+### SMS Router Client
+
+The SMS router Android app intercepts inbound SMS via system broadcasts, persists per-SIM settings, and forwards
+messages to Mattermost/Telegram webhooks through a Ktor HTTP client. Compose Material 3 screens expose diagnostics,
+while Room stores delivery logs for later auditing.
 
 Technology Stack
 ----------------
@@ -77,15 +87,11 @@ The system uses modern Kotlin-based technologies throughout the stack:
 
 ##### Client Technologies
 
-| **Component**    | **Technology**        | **Version** |
-|------------------|-----------------------|-------------|
-| Framework        | Compose Multiplatform | 1.8.1       |
-| Language         | Kotlin                | 2.1.21      |
-| Navigation       | Decompose             | 3.3.0       |
-| DI Container     | Koin                  | 4.1.0       |
-| HTTP Client      | Ktor                  | 3.1.3       |
-| State Management | Essenty               | 2.5.0       |
-| Date/Time        | Kotlinx.datetime      | 0.6.2       |
+| **Client** | **Stack Highlights** |
+|------------|-----------------------|
+| Tablet     | Compose Multiplatform 1.8.1, Decompose 3.3.0, Koin 4.1.0, Essenty 2.5.0, Ktor 3.1.3, Kotlinx.datetime 0.6.2 |
+| TV         | Jetpack Compose for TV, Hilt, Retrofit + OkHttp, Coil (SVG/AVIF), ZXing, Kotlin Coroutines/Flow |
+| SMS Router | Android Compose Material 3, Koin, Ktor HTTP client, Room, Napier/SLF4J logging, Kotlinx.serialization |
 
 Data Flow and Integration Patterns
 ----------------------------------

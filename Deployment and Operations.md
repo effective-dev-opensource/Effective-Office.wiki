@@ -77,6 +77,28 @@ The system requires the following core environment variables:
 | `APPLICATION_URL` | Production webhook URL | https://app.example.com/api/calendar/webhook |
 | `TEST_APPLICATION_URL` | Test webhook URL | https://test.example.com/api/calendar/webhook |
 | `FIREBASE_CREDENTIALS` | Firebase service account | Base64-encoded JSON |
+| `LEADERID_EVENTS_PERIOD_DAYS` | Event search period (days) | `14` |
+| `LEADERID_DEFAULT_CITY_ID` | Default LeaderId city ID | `123` |
+| `LEADERID_DEFAULT_PLACE_ID` | Default LeaderId place ID | `1234` |
+| `LEADERID_DEFAULT_PAGINATION_SIZE` | Default pagination size | `100` |
+| `SYNOLOGY_IP` | Synology NAS base URL | `https://synology.example:443/` |
+| `SYNOLOGY_LOGIN` | Synology username | `Login` |
+| `SYNOLOGY_PASSWORD` | Synology password | `Pass123` |
+| `SYNOLOGY_ALBUM_NAME` | Default Synology album name | `Best of 2024` |
+| `CLOCKIFY_API_KEY` | Clockify API key | `123testTIJ42J125jfNLG1YWRSDVJlNWNiZjYz` |
+| `CLOCKIFY_WORKSPACE_ID` | Clockify workspace ID | `123123d6FDBS12ec3c` |
+| `CLOCKIFY_PROJECT_ID` | Clockify project ID | `123123hdf15r19cf5a66` |
+| `NOTION_TOKEN` | Notion API token | `ntn_token-123` |
+| `NOTION_TEAMMATES_DATABASE_ID` | Notion teammates database ID | `1bfc8889e4c8816` |
+| `NOTION_SUPERNOVA_DB_ID` | Notion Supernova database ID | `1bfc8889e4c8817` |
+| `PHOTO_SAVER_MATTERMOST_BASE_URL` | Mattermost base URL | `https://your-mattermost.com` |
+| `PHOTO_SAVER_MATTERMOST_TOKEN` | Mattermost access token | `Bearer your-mattermost-token` |
+| `PHOTO_SAVER_EMOJI_REQUEST_SAVE` | Emoji used to request photo saving | `save` |
+| `PHOTO_SAVER_EMOJI_SUCCESS` | Emoji used to mark successful sync | `white_check_mark` |
+| `PHOTO_SAVER_SYNOLOGY_BASE_URL` | Synology base URL for Photo Saver | `https://your-synology.com` |
+| `PHOTO_SAVER_SYNOLOGY_USERNAME` | Synology username for Photo Saver | `admin` |
+| `PHOTO_SAVER_SYNOLOGY_PASSWORD` | Synology password for Photo Saver | `password` |
+| `PHOTO_SAVER_SYNOLOGY_ALBUM_NAME` | Synology album name for synced photos | `2025` |
 
 **Application Configuration Structure**
 

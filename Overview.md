@@ -72,16 +72,36 @@ The system is organized into distinct modules with clear responsibilities:
 
 ## Backend Modules
 
-| **Module**                    | **Purpose**                            | **Key Classes**                                  |
-|------------------------------|----------------------------------------|--------------------------------------------------|
-| `backend.app`                | Main application and configuration     | `SpringBootApplication`                          |
-| `booking.core`              | Core booking business logic            | `CalendarProvider`, `Booking`                   |
-| `booking.calendar.google`   | Google Calendar integration            | `GoogleCalendarProvider`                         |
-| `workspace`                 | Room and space management              | `WorkspaceDomainService`                         |
-| `notifications`             | Push notification handling             | `NotificationService`                            |
-| `authorization`             | Authentication and security            | `JWT`, `Spring Security`                         |
+### Core Infrastructure
+
+| **Module**        | **Purpose**                             | **Highlights**                                  |
+|-------------------|-----------------------------------------|-------------------------------------------------|
+| `core:domain`     | Domain models and business rules        | Shared entities, validation logic               |
+| `core:data`       | Transport and API contracts             | REST DTOs, serialization schemas                |
+| `core:repository` | Data access and persistence interfaces  | JPA repositories, database abstractions         |
+| `app`             | Spring Boot entry point & configuration | Application bootstrap, global configuration     |
+
+### Feature Modules
+
+| **Module**              | **Purpose**              | **Key APIs / Responsibilities**                  |
+|-------------------------|--------------------------|--------------------------------------------------|
+| `user`                  | User management          | User CRUD, profile data                          |
+| `authorization`         | Auth & security          | JWT issuance, Spring Security integration        |
+| `booking:core`          | Booking workflows        | Booking CRUD, availability checks                |
+| `workspace`             | Workspace inventory      | Room/space CRUD, metadata                        |
+| `calendar-subscription` | Google Calendar sync     | Subscription lifecycle, webhook renewals         |
+| `notifications`         | Push notifications       | FCM integration, broadcast APIs                  |
+| `duolingo`              | Duolingo integration     | XP leaderboard ingestion                         |
+| `leader-id`             | Leader ID events         | Event retrieval, filtering, QR payloads          |
+| `photo-saver:core`      | Photo ingestion pipeline | Reaction filtering, scheduled sync orchestration |
+| `photo-saver`           | Mattermost provider      | Mattermost API access, media download            |
+| `photos`                | Synology photo retrieval | Album browsing APIs, pagination                  |
+| `sport`                 | Sport tracking           | Activity stats ingestion                         |
+| `teammates`             | Teammate directory       | Profile data, scoring, filtering                 |
 
 ## Client Modules
+
+### Tablet Client (Compose Multiplatform)
 
 | **Module**                    | **Purpose**                            | **Key Components**                               |
 |------------------------------|----------------------------------------|--------------------------------------------------|
@@ -91,6 +111,25 @@ The system is organized into distinct modules with clear responsibilities:
 | `feature.fastBooking`       | Quick reservation workflow             | `FastBookingComponent`                           |
 | `feature.slot`              | Time slot visualization                | `SlotComponent`                                  |
 | `core.domain`               | Business logic and use cases           | `CreateBookingUseCase`, `RoomInfoUseCase`       |
+
+### TV Client (Compose Multiplatform)
+
+| **Module**        | **Purpose**                            | **Key Components**                           |
+|-------------------|----------------------------------------|----------------------------------------------|
+| `composeApp`      | TV + desktop entry point               | `RootComponent`, autoplay orchestration      |
+| `feature:menu`    | Category selection & remote navigation | `MenuComponent`, `CategoryCard`              |
+| `feature:stories` | Employee celebrations & story cards    | `StoriesAutoplayFeature`, `StoriesComponent` |
+| `feature:photos`  | Synology photo slideshow               | `PhotosAutoplayFeature`, `PhotosComponent`   |
+| `feature:events`  | Leader ID / calendar events            | `EventsAutoplayFeature`, `EventsComponent`   |
+
+### SMS Router Client (Android)
+
+| **Module**     | **Purpose**                        | **Key Components**                                         |
+|----------------|------------------------------------|------------------------------------------------------------|
+| `app`          | Android entry point + DI bootstrap | `MainActivity`                                             |
+| `data`         | Persistence & networking           | `SettingsRepository`, `SmsLogsRepository`, `SmsApiService` |
+| `domain`       | Business logic + use cases         | `ForwardSmsUseCase`,                                       |
+| `presentation` | Compose UI + ViewModels            | `SettingsViewModel`, `MessagesScreen`, `SmsReceiver`       |
 
 # Deployment and Operational Model
 The system is containerized and deployed using Docker Compose with proper reverse proxy configuration:
