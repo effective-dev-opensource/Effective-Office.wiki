@@ -84,7 +84,7 @@ The tablet client follows a layered architecture with shared core modules and in
 
 The TV client follows a layered architecture with shared core modules and independent feature modules. Each feature module implements complete user scenarios using a common infrastructure optimized for TV screens.
 
-![client-module-structure.svg](media/project-structure/tv-module-structure.svg)
+![tv-module-structure.svg](media/project-structure/tv-module-structure.svg)
 
 
 ### TV Core Modules
